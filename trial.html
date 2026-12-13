@@ -48,9 +48,9 @@ h2{font-size:28px;line-height:1.3;font-weight:900;letter-spacing:-.02em;margin-b
 .say b{display:block;font-size:21px;line-height:1.4;font-weight:900}
 .say b em{font-style:normal;color:var(--y)}
 .say p{margin-top:8px;color:#c4cbe0;font-size:14px}
-.heroimg{margin-top:26px;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
-.heroimg img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:14px;display:block;box-shadow:0 10px 24px rgba(17,24,39,.14)}
-.heroimg img:nth-child(2){transform:translateY(-14px)}
+.heroimg{margin-top:18px;margin-bottom:6px;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.heroimg img,.heroimg video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:14px;display:block;box-shadow:0 10px 24px rgba(17,24,39,.14)}
+.heroimg>*:nth-child(2){transform:translateY(-10px)}
 /* 숫자 상자 */
 .stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:24px}
 .stat{background:var(--w);border-radius:18px;padding:22px 12px;text-align:center}
@@ -137,29 +137,25 @@ footer{padding:28px 0 20px;color:var(--sub);font-size:12px;text-align:center}
 
 <div class="top"><div class="in">
  <a class="brand" href="index.html"><svg viewBox="0 0 40 40"><path d="M9 5.5c0-2.2 2.4-3.6 4.3-2.5l22.5 13.6c1.9 1.1 1.9 3.8 0 4.9L13.3 35.1C11.4 36.2 9 34.8 9 32.6z" fill="#13235a"/><path d="M22 10l-7 12h6l-2 9 8-13h-6z" fill="#FFE11A"/></svg>콘텐츠 발전소</a>
- <a data-goatcounter-click="apply-top" class="pillbtn" href="#apply">1분 신청하기 →</a>
+ <a data-goatcounter-click="apply-top" class="pillbtn" href="https://docs.google.com/forms/d/e/1FAIpQLSd1qi2s91iR-OJTnCm0PlbsiFs2QDVlqBCcyeTWVgJ8qmVJ5g/viewform">1분 신청하기 →</a>
 </div></div>
 
 <!-- 히어로 -->
 <section class="hero"><div class="wrap">
  <p class="lab">숏폼 · 처음 한 편 체험</p>
  <h1>찍을 사람 없어도<br>숏폼은 저희가.</h1>
- <p class="anchor">기획+편집 한 편 정가 <s>20만 원</s> <small>(VAT 별도)</small></p>
- <div class="price"><b>9,900원</b><span>첫 편만 · VAT 포함 · 한 분당 한 번</span></div>
- <div class="row2">
-  <a data-goatcounter-click="apply-hero" class="btn" href="#apply">제작 신청하기</a>
-  <a class="btn ghost" href="#samples">샘플 보기</a>
- </div>
- <p class="note">추가 비용 없이 9,900원 · 한 달에 열 자리만 받습니다</p>
- <div class="say">
-  <b>촬영본 없어도 돼요.<br><em>원하는 영상이 뭔지만</em> 말씀해 주세요.</b>
-  <p>사진 몇 장이나, 만들고 싶은 영상 참고 링크만 보내 주셔도 됩니다.</p>
- </div>
  <div class="heroimg">
-  <img src="samples/nursing_home.jpg" alt="요양원 샘플">
-  <img src="samples/dental.jpg" alt="치과 샘플">
-  <img src="samples/law_office.jpg" alt="법률사무소 샘플">
+  <video src="samples/prev_nursing_home.mp4" poster="samples/nursing_home.jpg" autoplay muted loop playsinline preload="auto" aria-label="요양원 샘플"></video>
+  <video src="samples/prev_dental.mp4" poster="samples/dental.jpg" autoplay muted loop playsinline preload="auto" aria-label="치과 샘플"></video>
+  <video src="samples/prev_law_office.mp4" poster="samples/law_office.jpg" autoplay muted loop playsinline preload="auto" aria-label="법률사무소 샘플"></video>
  </div>
+ <p class="anchor">기획+편집 한 편 정가 <s>20만 원</s> <small>(VAT 별도)</small></p>
+ <div class="price"><b>9,900원</b><span>첫 편만 · VAT 포함</span></div>
+ <div class="row2">
+  <a data-goatcounter-click="apply-hero" class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSd1qi2s91iR-OJTnCm0PlbsiFs2QDVlqBCcyeTWVgJ8qmVJ5g/viewform">9,900원 신청하기</a>
+  <a data-goatcounter-click="dm-hero" class="btn ghost" href="https://ig.me/m/bin.e.papa">DM으로 물어보기</a>
+ </div>
+ <p class="note">사진 몇 장만 있어도 돼요 · 신청만으로 결제되지 않아요</p>
 </div></section>
 
 <!-- 숫자 -->
@@ -247,7 +243,7 @@ footer{padding:28px 0 20px;color:var(--sub);font-size:12px;text-align:center}
    <div><small>수정</small><b>1회</b></div>
    <div><small>자리</small><b>월 10자리</b></div>
   </div>
-  <a data-goatcounter-click="apply-mid" class="btn" href="#apply">9,900원으로 첫 숏폼 받기 →</a>
+  <a data-goatcounter-click="apply-mid" class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSd1qi2s91iR-OJTnCm0PlbsiFs2QDVlqBCcyeTWVgJ8qmVJ5g/viewform">9,900원으로 첫 숏폼 받기 →</a>
  </div>
 </div></section>
 
@@ -303,7 +299,7 @@ footer{padding:28px 0 20px;color:var(--sub);font-size:12px;text-align:center}
  <h2>우리 업종부터<br>알려 주세요</h2>
  <p class="lead">업종과 원하는 영상 한 줄만 남겨 주세요.<br>남겨 주신다고 결제되지 않습니다.</p>
  <a data-goatcounter-click="form-open" class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSd1qi2s91iR-OJTnCm0PlbsiFs2QDVlqBCcyeTWVgJ8qmVJ5g/viewform">9,900원 제작 신청하기 →</a>
- <a class="btn ghost" href="https://www.instagram.com/bin.e.papa/">인스타 DM으로 물어보기</a>
+ <a data-goatcounter-click="dm-bottom" class="btn ghost" href="https://ig.me/m/bin.e.papa">인스타 DM으로 물어보기</a>
  <small>한 달에 열 자리만 받습니다</small>
 </div></section>
 
@@ -311,7 +307,7 @@ footer{padding:28px 0 20px;color:var(--sub);font-size:12px;text-align:center}
 
 <div class="bar"><div class="in">
  <div class="t"><b>처음 한 편 9,900원</b><span>VAT 포함 · 한 달 열 자리</span></div>
- <a data-goatcounter-click="apply-sticky" href="#apply">제작 신청하기</a>
+ <a data-goatcounter-click="apply-sticky" href="https://docs.google.com/forms/d/e/1FAIpQLSd1qi2s91iR-OJTnCm0PlbsiFs2QDVlqBCcyeTWVgJ8qmVJ5g/viewform">제작 신청하기</a>
 </div></div>
 
 <script data-goatcounter="https://contentplant.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
